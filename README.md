@@ -6,7 +6,7 @@ Vanilla furnace crafting uses bricks, and the furnace, blast furnace, and smoker
 
 ## Requirements
 
-- Minecraft 1.21.4
+- Minecraft 1.21.1
 - Fabric Loader
 - Fabric API
 - Java 21 or later
