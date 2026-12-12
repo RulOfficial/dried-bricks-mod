@@ -70,10 +70,12 @@ java {
 }
 
 jar {
-	inputs.property "archivesName", project.base.archivesName
+	from("LICENSE CC BY-NC-SA 4.0") {
+		into("META-INF/licenses")
+	}
 
-	from("LICENSE") {
-		rename { "${it}_${inputs.properties.archivesName}"}
+	from("LICENSE-BrickFurnace.txt") {
+		into("META-INF/licenses")
 	}
 }
 
