@@ -3,7 +3,7 @@
 	"id": "driedbricksmod",
 	"version": "${version}",
 	"name": "Dried Bricks Mod",
-	"description": "Adds placeable wet bricks, changes the vanilla furnace recipe, and applies BrickFurnace textures and names",
+	"description": "Adds placeable wet bricks, changes the vanilla furnace recipe, and applies BrickFurnace textures and names.",
 	"authors": [
 		"Rul"
 	],
