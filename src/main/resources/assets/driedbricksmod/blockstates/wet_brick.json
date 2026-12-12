@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "drying_level=0,axis=x": { "model": "driedbricksmod:block/wet_brick_0", "y": 90 },
+    "drying_level=0,axis=z": { "model": "driedbricksmod:block/wet_brick_0" },
+    "drying_level=1,axis=x": { "model": "driedbricksmod:block/wet_brick_1", "y": 90 },
+    "drying_level=1,axis=z": { "model": "driedbricksmod:block/wet_brick_1" },
+    "drying_level=2,axis=x": { "model": "driedbricksmod:block/wet_brick_2", "y": 90 },
+    "drying_level=2,axis=z": { "model": "driedbricksmod:block/wet_brick_2" },
+    "drying_level=3,axis=x": { "model": "driedbricksmod:block/wet_brick_3", "y": 90 },
+    "drying_level=3,axis=z": { "model": "driedbricksmod:block/wet_brick_3" },
+    "drying_level=4,axis=x": { "model": "driedbricksmod:block/wet_brick_4", "y": 90 },
+    "drying_level=4,axis=z": { "model": "driedbricksmod:block/wet_brick_4" }
+  }
+}

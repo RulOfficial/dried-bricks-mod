@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "driedbricksmod",
+	"version": "${version}",
+	"name": "Dried Bricks Mod",
+	"description": "Adds placeable wet bricks that dry in bright light and drop vanilla bricks.",
+	"authors": [
+		"Rul"
+	],
+	"contact": {
+		"sources": "https://github.com/RulOfficial/dried-bricks-mod"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/driedbricksmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"rul.driedbricksmod.DriedBricksMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

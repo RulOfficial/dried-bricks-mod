@@ -1,0 +1,21 @@
+{
+  "parent": "block/block",
+  "textures": {
+    "particle": "driedbricksmod:block/wet_brick_4",
+    "texture": "driedbricksmod:block/wet_brick_4"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 5],
+      "to": [14, 4, 11],
+      "faces": {
+        "down": {"texture": "#texture", "cullface": "down"},
+        "up": {"texture": "#texture"},
+        "north": {"texture": "#texture"},
+        "south": {"texture": "#texture"},
+        "west": {"texture": "#texture"},
+        "east": {"texture": "#texture"}
+      }
+    }
+  ]
+}
