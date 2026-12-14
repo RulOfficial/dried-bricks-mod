@@ -31,8 +31,6 @@ The built mod is output to `build/libs/`.
 
 Furnace textures and localized names are adapted from [BrickFurnace by cech12](https://github.com/cech12/BrickFurnace/tree/1.21.1), branch `1.21.1`.
 
-The original assets are licensed under MIT, and the full license notice is included in `LICENSE-BrickFurnace.txt`.
-
 ## License
 
 The mod's original content is licensed under CC BY-NC-SA 4.0.
